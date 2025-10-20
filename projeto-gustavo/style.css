@@ -15,7 +15,6 @@ body{
 
 #geral{
 	width:500px;
-	background:#FFFFFF;
 	float:left;
 }
 
@@ -43,7 +42,7 @@ body{
 	font-size: 18px;
 	font-style: normal;
 	font-weight: bold;
-	color: #990000;
+	color: #ffffff;
 	margin-top: 20px;
 	margin-left: 5px;
 }
@@ -62,7 +61,6 @@ body{
 	float: left;
 	width: 480px;
 	margin-bottom: 10px;
-	background:#F5F5F5;
 	padding:10px;
 }
 #mural input{
@@ -70,7 +68,7 @@ body{
 	padding-top: 7px;
 	padding-bottom: 7px;
 	margin-top: 3px;
-	border: 1px solid #666666;
+	border: 1px solid #000000;
 }
 #mural textarea {
 	padding: 5px;
@@ -108,3 +106,9 @@ body{
 	color:#CCCCCC;
 	text-decoration:none;
 }
+
+body {
+    background-color: black;
+    color: white;
+  }
+  
