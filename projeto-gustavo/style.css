@@ -450,3 +450,4 @@ textarea {
     flex: 1 1 650px; /* Aumenta a base do flex para o textarea dominar a linha */
     min-height: 120px; /* NOVO: Garante altura suficiente para o botão ficar ao lado */
 }
+
